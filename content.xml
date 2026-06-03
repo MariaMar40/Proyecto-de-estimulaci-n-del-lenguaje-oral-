@@ -1,0 +1,963 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260603202416SY0YRP</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260603202416ROZJMT</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Escucho, identifico y me comunico</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Estimulación del lenguaje oral </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>María del Mar Castro Salazar</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Se trata de un proyecto para la estimulación y desarrollo del lenguaje en alumnos/as con Necesidades Educativas Especiales (NEE) sin lenguaje oral escolarizados en un Centro de Educativo de Educación Especial (CEEE) </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780498156081</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpy6mpsu-u07zp0fnr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpy6mpsv-tgk793873</odePageId>
+  <odeParentPageId>page-mpy6mpsu-u07zp0fnr</odeParentPageId>
+  <pageName>1. Presentación del proyecto (Tarea 2.1)</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Presentación del proyecto (Tarea 2.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Presentación del proyecto (Tarea 2.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpy6mpsv-tgk793873</odePageId>
+      <odeBlockId>block-1780483129685-t66ply9yt</odeBlockId>
+      <blockName>Escucho, identifico y me comunico</blockName>
+      <iconName>think_alt</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpy6mpsv-tgk793873</odePageId>
+          <odeBlockId>block-1780483129685-t66ply9yt</odeBlockId>
+          <odeIdeviceId>idevice-1780483129682-lad654r6e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="5 sesiones de 30-40 min">5 sesiones de 30-40 min</span></dt><dd></dd></div><div class="inline"><dt><span title="Individuales o pequeños grupos">Individuales o pequeños grupos</span></dt><dd>12</dd></div></dl><p><strong>* Destinatarios</strong>: Este proyecto está dirigido al alumnado con NEE escolarizado en Centro Educativo Específico de Educación Especial.</p>
+<p><strong>* Finalidad:</strong> Desarrollar la discriminación auditiva y favorecer el desarrollo del lenguaje y de la comunicación oral mediante actividades digitales, apoyos visuales y herramientas interactivas. </p>
+<p><strong>* Centro de interés</strong>: Los sonidos del entorno y cotidianos. </p>
+<p><strong>* Materias implicadas</strong>:</p>
+<p>    - Audición y Lenguaje.</p>
+<p>    - Comunicación y representación.</p>
+<p>    - Autonomía personal</p>
+<p><img src="{{context_path}}/content/resources/descarga.jpg" width="285" height="177" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Realizaremos una rutina de pensamiento aplicando la rutina <strong>"Veo-pienso- me pregunto" </strong>inicio y final de cada actividad: </p>
+<p>1. Veo: ¿Qué escucho y veo en la imagen?</p>
+<p>2. Pienso: ¿Qué creo que significa o qué es?</p>
+<p>3. Me pregunto: ¿Qué quiero saber o aprender?</p>
+<p>Con esta actividad, favorecemos la reflexión y la participación del alumno/a. </p>
+<p><img src="{{context_path}}/content/resources/images (2).jpg" width="289" height="175" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780483129682-lad654r6e","textInfoDurationInput":"","textInfoDurationTextInput":"5 sesiones de 30-40 min","textInfoParticipantsInput":"12","textInfoParticipantsTextInput":"Individuales o pequeños grupos","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"5 sesiones de 30-40 min\">5 sesiones de 30-40 min</span></dt><dd></dd></div><div class=\"inline\"><dt><span title=\"Individuales o pequeños grupos\">Individuales o pequeños grupos</span></dt><dd>12</dd></div></dl><p><strong>* Destinatarios</strong>: Este proyecto está dirigido al alumnado con NEE escolarizado en Centro Educativo Específico de Educación Especial.</p>\n<p><strong>* Finalidad:</strong> Desarrollar la discriminación auditiva y favorecer el desarrollo del lenguaje y de la comunicación oral mediante actividades digitales, apoyos visuales y herramientas interactivas. </p>\n<p><strong>* Centro de interés</strong>: Los sonidos del entorno y cotidianos. </p>\n<p><strong>* Materias implicadas</strong>:</p>\n<p>    - Audición y Lenguaje.</p>\n<p>    - Comunicación y representación.</p>\n<p>    - Autonomía personal</p>\n<p><img src=\"{{context_path}}/content/resources/descarga.jpg\" width=\"285\" height=\"177\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Realizaremos una rutina de pensamiento aplicando la rutina <strong>\"Veo-pienso- me pregunto\" </strong>inicio y final de cada actividad: </p>\n<p>1. Veo: ¿Qué escucho y veo en la imagen?</p>\n<p>2. Pienso: ¿Qué creo que significa o qué es?</p>\n<p>3. Me pregunto: ¿Qué quiero saber o aprender?</p>\n<p>Con esta actividad, favorecemos la reflexión y la participación del alumno/a. </p>\n<p><img src=\"{{context_path}}/content/resources/images (2).jpg\" width=\"289\" height=\"175\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpy6mpsx-otg7tcj2d</odePageId>
+  <odeParentPageId>page-mpy6mpsu-u07zp0fnr</odeParentPageId>
+  <pageName>2. Información de derechos digitales (Tarea 2.3)</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Información de derechos digitales (Tarea 2.3)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Información de derechos digitales (Tarea 2.3)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Información de derechos digitales (Tarea 2.3)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpy6mpsx-otg7tcj2d</odePageId>
+      <odeBlockId>block-1780507435195-t8jlwtgwo</odeBlockId>
+      <blockName>Protegemos nuestros datos y derechos</blockName>
+      <iconName>start</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpy6mpsx-otg7tcj2d</odePageId>
+          <odeBlockId>block-1780507435195-t8jlwtgwo</odeBlockId>
+          <odeIdeviceId>idevice-1780507435192-jehwdkfxn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>00:40</dd></div><div class="inline"><dt><span title="Pequeño grupo o individual">Pequeño grupo o individual</span></dt><dd>1 o 2 personas</dd></div></dl><p>Durante el desarrollo del proyecto se promoverá un uso seguro y responsable de las tecnologías digitales, respetando la privacidad, la protección de datos personales y los derechos digitales del alumnado. </p>
+<p></p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-03 182644.png" width="329" height="797" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780507435192-jehwdkfxn","textInfoDurationInput":"00:40","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"1 o 2 personas","textInfoParticipantsTextInput":"Pequeño grupo o individual","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>00:40</dd></div><div class=\"inline\"><dt><span title=\"Pequeño grupo o individual\">Pequeño grupo o individual</span></dt><dd>1 o 2 personas</dd></div></dl><p>Durante el desarrollo del proyecto se promoverá un uso seguro y responsable de las tecnologías digitales, respetando la privacidad, la protección de datos personales y los derechos digitales del alumnado. </p>\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-03 182644.png\" width=\"329\" height=\"797\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpy6mpsx-3hqceyk74</odePageId>
+  <odeParentPageId>page-mpy6mpsu-u07zp0fnr</odeParentPageId>
+  <pageName>3. Descripción del producto final (Tarea 4.1)</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Descripción del producto final (Tarea 4.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Descripción del producto final (Tarea 4.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. Descripción del producto final (Tarea 4.1)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpy6mpsx-3hqceyk74</odePageId>
+      <odeBlockId>block-1780498580906-u9fwils71</odeBlockId>
+      <blockName>Panel comunicativo interactivo</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpy6mpsx-3hqceyk74</odePageId>
+          <odeBlockId>block-1780498580906-u9fwils71</odeBlockId>
+          <odeIdeviceId>idevice-1780498580904-co3osjmah</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="5 sesiones">5 sesiones</span></dt><dd>00:40</dd></div><div class="inline"><dt><span title="Pequeño grupo">Pequeño grupo</span></dt><dd>1 o 2</dd></div></dl><p>Los alumnos/as elaborarán un panel comunicativo digital mediante Genially. <img src="{{context_path}}/content/resources/Novedades-Genially-Julio-2022.webp" width="396" height="198" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>El panel incluirá: </p>
+<p>- Palabras funcionales para comunicarse.</p>
+<p>- Sonidos  e imágenes los de animales. </p>
+<p>- Sonidos del entorno y cotidianos (naturaleza, medios de transportes, etc.)</p>
+<p>- Imágenes del vocabulario trabajado.</p>
+<p>Para realizar el tablero utilizaremos pictogramas de ARASAAC y sonidos de paginas web como: <a href="http://www.sonidos">www.sonidosdeanimales.com</a></p>
+<p><img src="{{context_path}}/content/resources/arasaac.jpg" width="225" height="225" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Genially permite integrar en el panel de comunicación permite integrar imágenes, sonidos y elementos interactivos, favoreciendo la comunicación y la participación activa del alumnado. </p>
+<p><img src="{{context_path}}/content/resources/63188e720faae.jpeg" width="632" height="313" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><br /></p>
+<p><br /></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780498580904-co3osjmah","textInfoDurationInput":"00:40","textInfoDurationTextInput":"5 sesiones","textInfoParticipantsInput":"1 o 2","textInfoParticipantsTextInput":"Pequeño grupo","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"5 sesiones\">5 sesiones</span></dt><dd>00:40</dd></div><div class=\"inline\"><dt><span title=\"Pequeño grupo\">Pequeño grupo</span></dt><dd>1 o 2</dd></div></dl><p>Los alumnos/as elaborarán un panel comunicativo digital mediante Genially. <img src=\"{{context_path}}/content/resources/Novedades-Genially-Julio-2022.webp\" width=\"396\" height=\"198\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>El panel incluirá: </p>\n<p>- Palabras funcionales para comunicarse.</p>\n<p>- Sonidos  e imágenes los de animales. </p>\n<p>- Sonidos del entorno y cotidianos (naturaleza, medios de transportes, etc.)</p>\n<p>- Imágenes del vocabulario trabajado.</p>\n<p>Para realizar el tablero utilizaremos pictogramas de ARASAAC y sonidos de paginas web como: <a href=\"http://www.sonidos\">www.sonidosdeanimales.com</a></p>\n<p><img src=\"{{context_path}}/content/resources/arasaac.jpg\" width=\"225\" height=\"225\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Genially permite integrar en el panel de comunicación permite integrar imágenes, sonidos y elementos interactivos, favoreciendo la comunicación y la participación activa del alumnado. </p>\n<p><img src=\"{{context_path}}/content/resources/63188e720faae.jpeg\" width=\"632\" height=\"313\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></p>\n<p><br /></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpy6mpsx-3hqceyk74</odePageId>
+      <odeBlockId>block-1780499643131-txyvfml7f</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpy6mpsx-3hqceyk74</odePageId>
+      <odeBlockId>block-1780499764457-aaq6qf58r</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpy6mpsx-23hmkejs1</odePageId>
+  <odeParentPageId>page-mpy6mpsu-u07zp0fnr</odeParentPageId>
+  <pageName>4. Curación de contenidos (Tarea 5.1)</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Curación de contenidos (Tarea 5.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Curación de contenidos (Tarea 5.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpy6mpsx-23hmkejs1</odePageId>
+      <odeBlockId>block-1780500830227-e3sqr6vdv</odeBlockId>
+      <blockName>Buscamos y creamos.</blockName>
+      <iconName>explore</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpy6mpsx-23hmkejs1</odePageId>
+          <odeBlockId>block-1780500830227-e3sqr6vdv</odeBlockId>
+          <odeIdeviceId>idevice-1780500830223-znjiemz22</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="2 sesiones">2 sesiones</span></dt><dd>00:40</dd></div><div class="inline"><dt><span title="Pequeño grupo">Pequeño grupo</span></dt><dd>1 o 2 personas</dd></div></dl><p>Realizaremos un Padlet en que incluiremos:</p>
+<p>- Videos de discriminación auditiva.</p>
+<p>- Recursos del lenguaje.</p>
+<p>- Actividades de fonemas para realizar la discriminación entre los que se vayan trabajando.</p>
+<p>- Herramientas digitales. </p>
+<p>Todo esto lo podemos observar en la captura de pantalla del padlet realizado. </p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-03 172851.png" width="576" height="324" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Además, a través de Symbaloo, facilitamos a los alumnos las herramientas como enlaces y páginas webs, así videos y páginas de actividades interactivas, que pueden facilitar y ayudar a realizar el panel de comunicación y trabajar cada una de los elementos del lenguaje. Cómo podemos ver en la captura del symbaloo realizado.</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-03 173324.png" width="621" height="295" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><br /></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780500830223-znjiemz22","textInfoDurationInput":"00:40","textInfoDurationTextInput":"2 sesiones","textInfoParticipantsInput":"1 o 2 personas","textInfoParticipantsTextInput":"Pequeño grupo","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"2 sesiones\">2 sesiones</span></dt><dd>00:40</dd></div><div class=\"inline\"><dt><span title=\"Pequeño grupo\">Pequeño grupo</span></dt><dd>1 o 2 personas</dd></div></dl><p>Realizaremos un Padlet en que incluiremos:</p>\n<p>- Videos de discriminación auditiva.</p>\n<p>- Recursos del lenguaje.</p>\n<p>- Actividades de fonemas para realizar la discriminación entre los que se vayan trabajando.</p>\n<p>- Herramientas digitales. </p>\n<p>Todo esto lo podemos observar en la captura de pantalla del padlet realizado. </p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-03 172851.png\" width=\"576\" height=\"324\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Además, a través de Symbaloo, facilitamos a los alumnos las herramientas como enlaces y páginas webs, así videos y páginas de actividades interactivas, que pueden facilitar y ayudar a realizar el panel de comunicación y trabajar cada una de los elementos del lenguaje. Cómo podemos ver en la captura del symbaloo realizado.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-03 173324.png\" width=\"621\" height=\"295\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><br /></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpy6mpsx-3vp5dqf6d</odePageId>
+  <odeParentPageId>page-mpy6mpsu-u07zp0fnr</odeParentPageId>
+  <pageName>5. Línea temporal del proyecto (Tarea 6.1)</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Línea temporal del proyecto (Tarea 6.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Línea temporal del proyecto (Tarea 6.1)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. Línea temporal del proyecto (Tarea 6.1)</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpy6mpsx-3vp5dqf6d</odePageId>
+      <odeBlockId>block-1780501548075-k6nso4479</odeBlockId>
+      <blockName>Organizamos cada una de nuestras tareas en el tiempo=)</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpy6mpsx-3vp5dqf6d</odePageId>
+          <odeBlockId>block-1780501548075-k6nso4479</odeBlockId>
+          <odeIdeviceId>idevice-1780501548073-w954mj025</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>00:40</dd></div><div class="inline"><dt><span title="Individual o pequeño grupo ">Individual o pequeño grupo </span></dt><dd>1 o 2 </dd></div></dl><p>Como en todo proyecto, en el nuestro también organizaremos a través de una línea temporal en la que detallemos que trabajaremos en cada sesión, qué actividad realizaremos, duración, herramientas digitales y manuales que utilizaremos, recursos técnicos como tablet o pizarra digital que necesitaremos y espacio físico en el realizaremos dicha sesión. </p>
+<p>Dicha línea cronológica la podemos observar en la siguiente imagen. </p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-03 174931.png" width="631" height="365" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780501548073-w954mj025","textInfoDurationInput":"00:40","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"1 o 2 ","textInfoParticipantsTextInput":"Individual o pequeño grupo ","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>00:40</dd></div><div class=\"inline\"><dt><span title=\"Individual o pequeño grupo \">Individual o pequeño grupo </span></dt><dd>1 o 2 </dd></div></dl><p>Como en todo proyecto, en el nuestro también organizaremos a través de una línea temporal en la que detallemos que trabajaremos en cada sesión, qué actividad realizaremos, duración, herramientas digitales y manuales que utilizaremos, recursos técnicos como tablet o pizarra digital que necesitaremos y espacio físico en el realizaremos dicha sesión. </p>\n<p>Dicha línea cronológica la podemos observar en la siguiente imagen. </p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-03 174931.png\" width=\"631\" height=\"365\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpy6mpsx-809o3spbp</odePageId>
+  <odeParentPageId>page-mpy6mpsu-u07zp0fnr</odeParentPageId>
+  <pageName>6. Evaluación.</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Evaluación.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Criterios de evaluación.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>6. Evaluación.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpy6mpsx-809o3spbp</odePageId>
+      <odeBlockId>block-1780502451850-5varx0g28</odeBlockId>
+      <blockName>Analizamos los resultados de nuestro proyecto</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpy6mpsx-809o3spbp</odePageId>
+          <odeBlockId>block-1780502451850-5varx0g28</odeBlockId>
+          <odeIdeviceId>idevice-1780502451848-v6w35zlco</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>00:40</dd></div><div class="inline"><dt><span title="Pequeño grupo">Pequeño grupo</span></dt><dd>1 o 2 alumno/as</dd></div></dl><p>La evaluación será continua, informativa e individualizada, adaptándose a las necesidades de cada alumno/a. A través de ella, valoraremos el desarrollo de la discriminación auditiva, la comunicación, y la participación den las diferentes actividades propuesta. Para ello, se utilizarán diversos instrumentos y herramientas de evaluación, facilitándose la recogida de información sobre el proceso de aprendizaje, progreso y dificultades de cada uno de los alumnos/as. </p>
+<p>Se evaluarán criterios como:</p>
+<p>- Identificación y discriminación de los sonidos trabajados.</p>
+<p>- Relaciona y asocia sonido-imagen</p>
+<p>-   Participa activamente.</p>
+<p>- Utiliza herramientas digitales.</p>
+<p>Para realizar esta evaluación utilizaremos dos instrumentos, como: </p>
+<p>- Observación sistemática mediante registro de observación. </p>
+<p>- Rúbrica. </p>
+<p><img src="{{context_path}}/content/resources/images.jpg" width="284" height="178" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780502451848-v6w35zlco","textInfoDurationInput":"00:40","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"1 o 2 alumno/as","textInfoParticipantsTextInput":"Pequeño grupo","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>00:40</dd></div><div class=\"inline\"><dt><span title=\"Pequeño grupo\">Pequeño grupo</span></dt><dd>1 o 2 alumno/as</dd></div></dl><p>La evaluación será continua, informativa e individualizada, adaptándose a las necesidades de cada alumno/a. A través de ella, valoraremos el desarrollo de la discriminación auditiva, la comunicación, y la participación den las diferentes actividades propuesta. Para ello, se utilizarán diversos instrumentos y herramientas de evaluación, facilitándose la recogida de información sobre el proceso de aprendizaje, progreso y dificultades de cada uno de los alumnos/as. </p>\n<p>Se evaluarán criterios como:</p>\n<p>- Identificación y discriminación de los sonidos trabajados.</p>\n<p>- Relaciona y asocia sonido-imagen</p>\n<p>-   Participa activamente.</p>\n<p>- Utiliza herramientas digitales.</p>\n<p>Para realizar esta evaluación utilizaremos dos instrumentos, como: </p>\n<p>- Observación sistemática mediante registro de observación. </p>\n<p>- Rúbrica. </p>\n<p><img src=\"{{context_path}}/content/resources/images.jpg\" width=\"284\" height=\"178\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780505214933-snez97f84</odePageId>
+  <odeParentPageId>page-mpy6mpsx-809o3spbp</odeParentPageId>
+  <pageName>6.1 Observación sistemática </pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6.1 Observación sistemática </value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780505214933-snez97f84</odePageId>
+      <odeBlockId>block-1780505240874-w7zxg2ab0</odeBlockId>
+      <blockName>Observamos cada cosa y gesto que hacemos</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780505214933-snez97f84</odePageId>
+          <odeBlockId>block-1780505240874-w7zxg2ab0</odeBlockId>
+          <odeIdeviceId>idevice-1780505240873-sgnohml63</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><dl><div class="inline"><dt><span title="Duración">Duración</span></dt><dd>00:40</dd></div><div class="inline"><dt><span title="Pequeño grupo">Pequeño grupo</span></dt><dd>1 o 2 alumnos/as</dd></div></dl><p>Realizaremos un registro de <strong>observación sistemática</strong>, el cual consiste en recopilar información de forma metódica, objetiva y planificada. Esta técnica de investigación, requiere definir previamente que se va a observar, cómo se registrarán los datos y las condiciones en las que se realizará, evitando cual sesgo. <img src="{{context_path}}/content/resources/ve3n4k7j5rijaz4qvw2vdokib36jc3sachvcdoaizecfr3dnitcq_3_0.png" width="326" height="183" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>En el caso de nuestro proyecto, a través de una tabla, registraremos información recogida sobe el comportamiento y participación del alumnado durante la realización de las actividades, a lo largo de todo el desarrollo del proyecto.</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-03 185922.png" width="476" height="271" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>Como he indicado anteriormente, realizaremos una observación directa a cada alumno/a, anotando avances, necesidades y dificultades encontradas, a través de escalas visuales y registros breves, teniendo en cuenta aquellas variables e inconvenientes que pueden aparecer en el alumnado a lo largo de las actividades, dificultando su realización.  </p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-03 190031.png" width="472" height="267" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780505240873-sgnohml63","textInfoDurationInput":"00:40","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"1 o 2 alumnos/as","textInfoParticipantsTextInput":"Pequeño grupo","textTextarea":"<div class=\"exe-text-activity\"><dl><div class=\"inline\"><dt><span title=\"Duración\">Duración</span></dt><dd>00:40</dd></div><div class=\"inline\"><dt><span title=\"Pequeño grupo\">Pequeño grupo</span></dt><dd>1 o 2 alumnos/as</dd></div></dl><p>Realizaremos un registro de <strong>observación sistemática</strong>, el cual consiste en recopilar información de forma metódica, objetiva y planificada. Esta técnica de investigación, requiere definir previamente que se va a observar, cómo se registrarán los datos y las condiciones en las que se realizará, evitando cual sesgo. <img src=\"{{context_path}}/content/resources/ve3n4k7j5rijaz4qvw2vdokib36jc3sachvcdoaizecfr3dnitcq_3_0.png\" width=\"326\" height=\"183\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>En el caso de nuestro proyecto, a través de una tabla, registraremos información recogida sobe el comportamiento y participación del alumnado durante la realización de las actividades, a lo largo de todo el desarrollo del proyecto.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-03 185922.png\" width=\"476\" height=\"271\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>Como he indicado anteriormente, realizaremos una observación directa a cada alumno/a, anotando avances, necesidades y dificultades encontradas, a través de escalas visuales y registros breves, teniendo en cuenta aquellas variables e inconvenientes que pueden aparecer en el alumnado a lo largo de las actividades, dificultando su realización.  </p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-03 190031.png\" width=\"472\" height=\"267\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780505236377-jh3frmalw</odePageId>
+  <odeParentPageId>page-mpy6mpsx-809o3spbp</odeParentPageId>
+  <pageName>6.2. Rúbrica de evaluación</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6.2. Rúbrica de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780505236377-jh3frmalw</odePageId>
+      <odeBlockId>block-1780506481804-c3encjnyx</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780505236377-jh3frmalw</odePageId>
+          <odeBlockId>block-1780506481804-c3encjnyx</odeBlockId>
+          <odeIdeviceId>idevice-1780506481801-r0v3m80yw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La <strong>rúbrica de evaluación </strong>es una herramienta de calificación en forma de matriz que permite detallar los criterios de desempeño y niveles de logro esperados en una tarea. </p>
+<p><img src="{{context_path}}/content/resources/images (1).jpg" width="267" height="189" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>En nuestro proyecto, valoraremos de forma clara y objetiva el producto final, evolución del alumno/a y adquisición de los objetivos. Principalmente se utilizará en la sesión 4 y 5 del proyecto.</p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-03 190823.png" width="363" height="205" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p>A través de criterios sencillos y adaptados, analizaremos y calificaremos cómo ha realizado las tareas nuestro alumnado, anotando todo los progresos, inconvenientes y variables que pueden aparecer a lo largo del desarrollo de las actividades planteadas. Las cuales nos sirven para futuras propuestas de mejora. </p>
+<p><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-03 190840.png" width="370" height="209" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780506481801-r0v3m80yw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La <strong>rúbrica de evaluación </strong>es una herramienta de calificación en forma de matriz que permite detallar los criterios de desempeño y niveles de logro esperados en una tarea. </p>\n<p><img src=\"{{context_path}}/content/resources/images (1).jpg\" width=\"267\" height=\"189\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>En nuestro proyecto, valoraremos de forma clara y objetiva el producto final, evolución del alumno/a y adquisición de los objetivos. Principalmente se utilizará en la sesión 4 y 5 del proyecto.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-03 190823.png\" width=\"363\" height=\"205\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p>A través de criterios sencillos y adaptados, analizaremos y calificaremos cómo ha realizado las tareas nuestro alumnado, anotando todo los progresos, inconvenientes y variables que pueden aparecer a lo largo del desarrollo de las actividades planteadas. Las cuales nos sirven para futuras propuestas de mejora. </p>\n<p><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-03 190840.png\" width=\"370\" height=\"209\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpy6mpsy-u3f9yn896</odePageId>
+  <odeParentPageId>page-mpy6mpsu-u07zp0fnr</odeParentPageId>
+  <pageName>7. Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Guía didáctica </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>7. Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpy6mpsy-u3f9yn896</odePageId>
+      <odeBlockId>block-1780508085778-0tkuvprqi</odeBlockId>
+      <blockName>Todo sobre nuestro proyecto</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpy6mpsy-u3f9yn896</odePageId>
+          <odeBlockId>block-1780508085778-0tkuvprqi</odeBlockId>
+          <odeIdeviceId>idevice-1780508085776-6donvetzq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>1. OBJETIVOS </strong></p>
+<p><strong>     - </strong>Desarrollar la discriminación auditiva.</p>
+<p>     - Favorecer la comunicación funcional.</p>
+<p>     - Utilizar herramientas digitales accesibles.</p>
+<p><strong>2. METODOLOGÍA </strong></p>
+<p>Utilizaremos una metodología activa basada en el aprendizaje basado en proyectos (ABP) y aprendizaje basado en el juego (ABJ) y teniendo en cuenta los principios DUA.</p>
+<p><strong>3. RECURSOS</strong></p>
+<p>Utilizaremos recursos digitales: genially, padlet, symbaloo, Jclic. Además de páginas interactivas como el wordwall.</p>
+<p> <strong>4. ATENCIÓN A LA DIVERSIDAD</strong></p>
+<p>Para facilitar las tareas, además de recursos digitales, utilizaremos pictogramas (Arasaac), apoyos visuales, adaptación de los tiempos y ayuda individualizada </p>
+<p><strong></strong></p>
+<p><strong></strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780508085776-6donvetzq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>1. OBJETIVOS </strong></p>\n<p><strong>     - </strong>Desarrollar la discriminación auditiva.</p>\n<p>     - Favorecer la comunicación funcional.</p>\n<p>     - Utilizar herramientas digitales accesibles.</p>\n<p><strong>2. METODOLOGÍA </strong></p>\n<p>Utilizaremos una metodología activa basada en el aprendizaje basado en proyectos (ABP) y aprendizaje basado en el juego (ABJ) y teniendo en cuenta los principios DUA.</p>\n<p><strong>3. RECURSOS</strong></p>\n<p>Utilizaremos recursos digitales: genially, padlet, symbaloo, Jclic. Además de páginas interactivas como el wordwall.</p>\n<p> <strong>4. ATENCIÓN A LA DIVERSIDAD</strong></p>\n<p>Para facilitar las tareas, además de recursos digitales, utilizaremos pictogramas (Arasaac), apoyos visuales, adaptación de los tiempos y ayuda individualizada </p>\n<p><strong></strong></p>\n<p><strong></strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
